@@ -6,7 +6,7 @@
 (function(){var q=location.search.match(/[?&]halloween=([01])/),on=!!q&&q[1]==="1";if(on){document.documentElement.classList.add("hw");document.addEventListener("DOMContentLoaded",function(){document.title="Fruti Reex · Noche de Halloween | Guayllabamba, Quito";var x=document.querySelector('meta[name="theme-color"]');if(x)x.content="#130A1D";});}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fruti Reex · Una malcriadita para el alma | Guayllabamba, Quito</title>
-<meta name="description" content="Fruti Reex: fresas, plátano y durazno con chocolate, crema reex y toppings en Guayllabamba, Quito. Conoce las malcriadas: Reex, Split, Tropical, Mix, Exótica, Reexita Chill y Godzilla.">
+<meta name="description" content="Fruti Reex: fresas, plátano y durazno con chocolate, crema reex y toppings en Guayllabamba, Quito. Conoce las malcriadas: Reex, Split, Tropical, Mix, Exótica, Reexita Chill, Babosa Chill y Godzilla.">
 <meta name="theme-color" content="#044E33">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="canonical" href="https://www.frutireex.com/">
@@ -391,8 +391,17 @@ button{font:inherit;color:inherit}
 .star-r .script{color:var(--pink)}
 .star-r .tag-price{background:var(--pink);color:var(--green-deep)}
 .star-r::before{content:"Chill";position:absolute;z-index:-1;right:-4%;bottom:-12%;font:400 clamp(7rem,14vw,12rem)/1 var(--f-script);color:rgb(229 123 174 / .16);rotate:-10deg}
+.star-m{grid-column:1/-1;background:linear-gradient(135deg,#FFD25A 0%,#FFB13D 100%);color:var(--green-deep);grid-template-columns:minmax(0,.55fr) minmax(0,1.45fr)}
+.star-m img{max-height:340px}
+.star-m .eyebrow{color:var(--pink-ink)}
+.star-m .script{color:var(--pink-ink)}
+.star-m .star-sub{margin-top:8px;font:700 1.05rem/1.3 var(--f-body);letter-spacing:.01em}
+.star-m p:not(.eyebrow):not(.star-sub){max-width:46ch}
+.star-m .tag-price{background:var(--green-deep);color:#FFD25A}
+.star-m::before{content:"Picante";position:absolute;z-index:-1;right:3%;bottom:-6%;font:400 clamp(7rem,15vw,13rem)/1 var(--f-script);color:rgb(194 69 127 / .15);rotate:-8deg}
+.star-new{position:absolute;right:20px;top:20px;width:98px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:var(--green-deep);font:400 .95rem/1 var(--f-disp);rotate:12deg;box-shadow:0 8px 18px rgb(0 0 0 / .18)}
 @media (max-width:980px){.stars{grid-template-columns:1fr}}
-@media (max-width:560px){.star{grid-template-columns:1fr;min-height:0}.star img{max-height:220px;margin-inline:auto;width:auto}}
+@media (max-width:560px){.star-new{width:80px;font-size:.8rem;right:14px;top:14px}.star{grid-template-columns:1fr;min-height:0}.star img{max-height:220px;margin-inline:auto;width:auto}}
 
 
 /* Toppings */
@@ -1227,7 +1236,7 @@ html.hw .hw-murci svg{width:100%;height:auto;display:block;animation:hwAletea .3
         <div class="hero-dino" aria-hidden="true" data-no-hw><svg viewBox="375.9 138.6 364.1 357.1"><use href="#lg-dino"/></svg></div>
         <img class="hw-dino" data-hw loading="lazy" src="assets/stk-hw26-globo.webp" width="701" height="720" alt="" aria-hidden="true">
         <span class="stk stk-men" style="--r:6deg">@frutireex</span>
-        <div class="badge"><div><b>7</b>malcriadas<br>en el menú</div></div>
+        <div class="badge"><div><b>8</b>malcriadas<br>en el menú</div></div>
       </div>
     </div>
   </section>
@@ -1398,6 +1407,17 @@ html.hw .hw-murci svg{width:100%;height:auto;display:block;animation:hwAletea .3
             <p>Fresas picantes con chamoy salado, chamoy dulce, tajín en polvo y gomitas de gusanito. Dulce, ácida y con su toque de picante.</p>
             <span class="tag-price">$3,50</span>
           </div>
+        </article>
+        <article class="star star-m rise" id="babosa" aria-labelledby="babosa-title">
+          <img src="assets/babosa-chill.webp" width="347" height="600" alt="Vaso de Babosa Chill: fresas y mango picantes con chamoy y tajín" loading="lazy">
+          <div>
+            <p class="eyebrow">Nueva en el menú</p>
+            <h3 class="disp" id="babosa-title">Babosa<span class="script">Chill</span></h3>
+            <p class="star-sub">Mango con fresa picante</p>
+            <p>Fresas y mangos picantes con chamoy salado, chamoy dulce, tajín en polvo y gomitas de gusanito.</p>
+            <span class="tag-price">$5,50</span>
+          </div>
+          <span class="star-new" aria-hidden="true">¡Nueva!</span>
         </article>
       </div>
 
@@ -2358,7 +2378,7 @@ html.hw .hw-murci svg{width:100%;height:auto;display:block;animation:hwAletea .3
     const cal = pb[0] ? parseFloat(pb[0].textContent.replace(",", ".")) : NaN, op = ps[0] ? parseInt(ps[0].textContent.replace(/\./g, ""), 10) : NaN;
     if (isFinite(cal) && /★/.test(pb[0].textContent)) setTimeout(() => tick(pb[0], 0, cal, v => v.toFixed(1).replace(".", ",") + " ★", 1.4), 450);
     if (isFinite(op) && /opiniones/.test(ps[0].textContent)) setTimeout(() => tick(ps[0], 0, op, v => String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ".") + " opiniones en Google", 1.6), 450);
-    const bb = document.querySelector(".hero-arch .badge b"); if (bb) setTimeout(() => tick(bb, 0, 7, v => String(Math.round(v)), 1), 950);
+    const bb = document.querySelector(".hero-arch .badge b"); if (bb) setTimeout(() => tick(bb, 0, 8, v => String(Math.round(v)), 1), 950);
     /* la portada se queda atrás con un leve paralaje mientras bajas */
     const hero = document.getElementById("inicio"), arch = document.querySelector(".hero-arch");
     if (scroll && hero && arch) scroll(animate(arch, {transform:["translateY(0px)", "translateY(90px)"]}, {ease:"linear"}), {target:hero, offset:["start start", "end start"]});
