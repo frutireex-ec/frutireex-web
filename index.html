@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <script>/* Modo Halloween APAGADO (6-nov-2026: pasó la temporada, la página vuelve al modo normal). Solo se ve con ?halloween=1, para probarlo o reusarlo el próximo año. */
 (function(){var q=location.search.match(/[?&]halloween=([01])/),on=!!q&&q[1]==="1";if(on){document.documentElement.classList.add("hw");document.addEventListener("DOMContentLoaded",function(){document.title="Fruti Reex · Noche de Halloween | Guayllabamba, Quito";var x=document.querySelector('meta[name="theme-color"]');if(x)x.content="#130A1D";});}})();</script>
-<script>/* Modo Fiestas de Quito 2026: ENCENDIDO para todos desde el 6-dic-2026. Se apaga solo al terminar el lunes 7-dic-2026 (hora de Ecuador); después se ve solo con ?quito=1. ?quito=0 lo apaga para probar. */
-(function(){var FQ_HASTA=Date.parse("2026-12-08T00:00:00-05:00"),FQ_SIEMPRE=Date.now()<FQ_HASTA,q=location.search.match(/[?&]quito=([01])/),on=q?q[1]==="1":FQ_SIEMPRE;if(on){document.documentElement.classList.add("fq");document.addEventListener("DOMContentLoaded",function(){document.title="Fruti Reex · ¡Que viva Quito! Fiestas de Quito 2026 | Guayllabamba";var x=document.querySelector('meta[name="theme-color"]');if(x)x.content="#071D44";});}})();</script>
+<script>/* Modo Fiestas de Quito: APAGADO desde el 8-dic-2026 (estuvo para todos el 6 y 7 de diciembre). Queda guardado para el próximo año: se ve solo con ?quito=1. Para encenderlo para todos, cambiar FQ_SIEMPRE a true. */
+(function(){var FQ_SIEMPRE=false,q=location.search.match(/[?&]quito=([01])/),on=q?q[1]==="1":FQ_SIEMPRE;if(on){document.documentElement.classList.add("fq");document.addEventListener("DOMContentLoaded",function(){document.title="Fruti Reex · ¡Que viva Quito! Fiestas de Quito 2026 | Guayllabamba";var x=document.querySelector('meta[name="theme-color"]');if(x)x.content="#071D44";});}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fruti Reex · Una malcriadita para el alma | Guayllabamba, Quito</title>
 <meta name="description" content="Fruti Reex: fresas, plátano y durazno con chocolate, crema reex y toppings en Guayllabamba, Quito. Conoce las malcriadas: Reex, Split, Tropical, Mix, Exótica, Reexita Chill, Babosa Chill y Godzilla.">
@@ -1311,7 +1311,7 @@ html.fq .ribbon::before{top:0}html.fq .ribbon::after{bottom:0}
           <a class="pill pill-line-cream" href="#halloween" data-hw>Stickers de Halloween</a>
         </div>
         <ul class="proof">
-          <li><b data-g="nota">4,9 ★</b><span data-g="opiniones">360 opiniones en Google</span></li>
+          <li><b data-g="nota">4,9 ★</b><span data-g="opiniones">361 opiniones en Google</span></li>
           <li><b>Desde 2024</b><span>de la mesita al local</span></li>
           <li><b>13:30–19:30</b><span>todos los días</span><span class="abierto" data-abierto hidden></span></li>
           <li class="vis-top" id="visitasTop" hidden><b>—</b><span>visitas a la página</span></li>
@@ -1762,7 +1762,7 @@ html.fq .ribbon::before{top:0}html.fq .ribbon::after{bottom:0}
         <div class="rating">
           <b class="disp" data-g="nota-sola">4,9</b>
           <span class="stars5" aria-hidden="true">★★★★★</span>
-          <span data-g="opiniones">360 opiniones en Google</span>
+          <span data-g="opiniones">361 opiniones en Google</span>
         </div>
         <div class="g-resenas" id="gResenas" hidden></div>
         <figure class="bubble pinkb"><q>Gracias, fuimos del sur y nos atendieron muy lindo. Nos encantó la atención ❤️🦖</q><figcaption class="who"><span class="av">N</span><span><b style="color:var(--ink)">Noah detalles con amor</b><br>Comentario en redes</span></figcaption></figure>
