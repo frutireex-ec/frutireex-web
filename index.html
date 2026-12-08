@@ -2639,9 +2639,9 @@ html.fq .ribbon::before{top:0}html.fq .ribbon::after{bottom:0}
   (function stickerWall(){
     const board = document.getElementById("stkBoard"); if (!board) return;
     let S = hay("stickers") ? D.stickers : [["stk-sombrero","El primero · 2024"],["stk-fantasma","Halloween 2024"],["stk-navidad-2024","Navidad 2024"],["stk-cupido","San Valentín 2025"],
-      ["stk-puchito","Puchito Reex"],["stk-diabluma","Diabluma Reex"],["stk-halloween-2025","Halloween 2025"],["stk-navidad-2025","Navidad 2025"],["stk-viuda","Año Viejo 2025"]];
+      ["stk-puchito","Puchito Reex"],["stk-diabluma","Diabluma Reex"],["stk-halloween-2025","Halloween 2025"],["stk-navidad-2025","Navidad 2025"],["stk-viuda","Año Viejo 2025"],
+      ["stk-hw26-globo","Halloween 2026"],["stk-hw26-monito","Halloween 2026"],["stk-hw26-garras","Halloween 2026"],["stk-hw26-rayas","Halloween 2026"],["stk-hw26-capa","Halloween 2026"]];
     const R = [-6, 4, -3, 7, -5, 3, -7, 5, -2];
-    if (document.documentElement.classList.contains("hw")) S = S.concat([["stk-hw26-globo","Halloween 2026"],["stk-hw26-monito","Halloween 2026"],["stk-hw26-garras","Halloween 2026"],["stk-hw26-rayas","Halloween 2026"],["stk-hw26-capa","Halloween 2026"]]);
     board.innerHTML = S.map((x, i) => '<li class="stk-it" style="--r:' + (x[2] != null ? x[2] : R[i % R.length]) + 'deg"><img src="' + ASSET(x[0]) + '" alt="Sticker del Tío Reex: ' + esc(x[1]) + '" loading="lazy"><span>' + esc(x[1]) + '</span></li>').join("");
     if (!MOTION_OK || board.getBoundingClientRect().top < innerHeight) return;
     const items = [...board.children]; items.forEach(li => { li.style.opacity = "0"; });
