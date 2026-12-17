@@ -1,12 +1,30 @@
 {
   "google": {
     "nota": 4.9,
-    "opiniones": 361,
+    "opiniones": 365,
     "data_id": "0x91d58b7485fdcf89:0x2e2cef1353b72836",
     "excluir": [
       "Freddy Navarrete"
     ],
     "resenas": [
+      {
+        "autor": "Chalacan Raysa",
+        "nota": 5,
+        "texto": "¡Una experiencia increíble! 🍓💕 Fue mi primera vez probando las frutillas con crema de Frutirex y, por Dios, ¡qué delicia! Estuvieron demasiado ricas, se nota el cariño y la dedicación en cada detalle. Además, la atención fue excelente, muy amables y atentos. Sin duda, un lugar al que volvería una y mil veces. ¡Súper recomendado! ❤️Definitivamente, encontraron la manera de hacer que una simple probadita se convierta en una experiencia inolvidable.",
+        "fecha": "2026-12-15"
+      },
+      {
+        "autor": "Amanda Moreta",
+        "nota": 5,
+        "texto": "Son las mejores que e probadoo",
+        "fecha": "2026-12-14"
+      },
+      {
+        "autor": "Lilian TZ",
+        "nota": 5,
+        "texto": "Es súper recomendado !!!la atención y los detalles 🤗me encantó … Muchas gracias ☺️",
+        "fecha": "2026-12-11"
+      },
       {
         "autor": "Jeysi Bedoya",
         "nota": 5,
@@ -22,30 +40,48 @@
       {
         "autor": "Diana Guzman",
         "nota": 5,
-        "texto": "Súper recomendado. El lugar muy bonito , la atención fue excelente , el sabor de las fresas, los toopings y el chocolate fue más que perfecto. Como sugerencia colocar un cambiador para bebés  (puede ser plegable y empotrado a la pared ) para no quitar espacio en el sanitario. Muchos éxitos y sigan adelante. ✨🙏😋",
+        "texto": "Súper recomendado. El lugar muy bonito , la atención fue excelente , el sabor de las fresas, los toopings y el chocolate fue más que perfecto. Como sugerencia colocar un cambiador para bebés (puede ser plegable y empotrado a la pared ) para no quitar espacio en el sanitario. Muchos éxitos y sigan adelante. ✨🙏😋",
         "fecha": "2026-11-16"
+      },
+      {
+        "autor": "Itati Cabezas",
+        "nota": 5,
+        "texto": "Me gustó muchísimo la atención no se diga super lindos, muchisimas gracias nos vemos en la proxima salida, hoy les visitamos desde la parroquia San José de Minas, muy rico 🦖🫶🏻",
+        "fecha": "2026-11-10"
+      },
+      {
+        "autor": "Maria Jose Lema",
+        "nota": 5,
+        "texto": "🍓 Desde el sur de Quito hasta Guayllabamba… ¡y sí, valió totalmente la pena! Las fresas de Frutireex son una delicia y el motivo perfecto para hacer una escapadita. ❤️ ¡Recomendadísimo para los amantes de las fresas!",
+        "fecha": "2026-11-10"
+      },
+      {
+        "autor": "Alex Kvitko",
+        "nota": 5,
+        "texto": "Hay lugares que se ganan el cariño de las personas por lo que ofrecen y por cómo las hacen sentir. Frutirex es uno de ellos. ¡Muchos éxitos y que sigan creciendo! ❤️",
+        "fecha": "2026-11-09"
+      },
+      {
+        "autor": "Emy Nicolalde",
+        "nota": 5,
+        "texto": "Un exelente servicio 🥰 me gustó mucho el trato que tiene el tío Reex hacia sus guaguas ♥️",
+        "fecha": "2026-11-08"
+      },
+      {
+        "autor": "Juridia Espin M",
+        "nota": 5,
+        "texto": "Super buenos un sabor nada empalagoso y los envíos súper bien empacados",
+        "fecha": "2026-11-08"
       },
       {
         "autor": "Ana Chango",
         "nota": 5,
-        "texto": "Lindo lugar para compartir  en familia y la atención muy buena",
-        "fecha": "2026-11-09"
-      },
-      {
-        "autor": "Victoria Carrasco",
-        "nota": 5,
-        "texto": "Un buen lugarr, muy recomendadoo la Gotzila estuvo buenasaaaaaaa 😉✨",
-        "fecha": "2026-11-09"
-      },
-      {
-        "autor": "Josue Solorzano",
-        "nota": 5,
-        "texto": "Excelente servicio por parte del personal de Frutireex, y muy deliciosas 😋",
-        "fecha": "2026-11-09"
+        "texto": "Lindo lugar para compartir en familia y la atención muy buena",
+        "fecha": "2026-11-07"
       }
     ],
-    "fuente": "Google Maps, más recientes (revisado el 8 de diciembre de 2026)",
-    "fecha": "2026-12-08"
+    "fuente": "Google Maps, más recientes (revisado el 17 de diciembre de 2026)",
+    "fecha": "2026-12-17"
   },
   "contador": {
     "servicio": "abacus.jasoncameron.dev/frutireex-com/visitas",
