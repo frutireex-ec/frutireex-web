@@ -1,12 +1,18 @@
 {
   "google": {
     "nota": 4.9,
-    "opiniones": 365,
+    "opiniones": 368,
     "data_id": "0x91d58b7485fdcf89:0x2e2cef1353b72836",
     "excluir": [
       "Freddy Navarrete"
     ],
     "resenas": [
+      {
+        "autor": "Erick Galindez",
+        "nota": 5,
+        "texto": "excelente atencion",
+        "fecha": "2026-12-18"
+      },
       {
         "autor": "Chalacan Raysa",
         "nota": 5,
@@ -38,40 +44,34 @@
         "fecha": "2026-11-22"
       },
       {
+        "autor": "MANTENIMIENTO CORPORATIVO",
+        "nota": 4,
+        "texto": "Buena atención",
+        "fecha": "2026-11-19"
+      },
+      {
         "autor": "Diana Guzman",
         "nota": 5,
         "texto": "Súper recomendado. El lugar muy bonito , la atención fue excelente , el sabor de las fresas, los toopings y el chocolate fue más que perfecto. Como sugerencia colocar un cambiador para bebés (puede ser plegable y empotrado a la pared ) para no quitar espacio en el sanitario. Muchos éxitos y sigan adelante. ✨🙏😋",
         "fecha": "2026-11-16"
       },
       {
-        "autor": "Itati Cabezas",
+        "autor": "Victoria Carrasco",
         "nota": 5,
-        "texto": "Me gustó muchísimo la atención no se diga super lindos, muchisimas gracias nos vemos en la proxima salida, hoy les visitamos desde la parroquia San José de Minas, muy rico 🦖🫶🏻",
-        "fecha": "2026-11-10"
+        "texto": "Un buen lugarr, muy recomendadoo la Gotzila estuvo buenasaaaaaaa 😉✨",
+        "fecha": "2026-11-14"
       },
       {
-        "autor": "Maria Jose Lema",
+        "autor": "Josue Solorzano",
         "nota": 5,
-        "texto": "🍓 Desde el sur de Quito hasta Guayllabamba… ¡y sí, valió totalmente la pena! Las fresas de Frutireex son una delicia y el motivo perfecto para hacer una escapadita. ❤️ ¡Recomendadísimo para los amantes de las fresas!",
-        "fecha": "2026-11-10"
+        "texto": "Excelente servicio por parte del personal de Frutireex, y muy deliciosas 😋",
+        "fecha": "2026-11-13"
       },
       {
-        "autor": "Alex Kvitko",
+        "autor": "NAYELY GUACOLLANTE",
         "nota": 5,
-        "texto": "Hay lugares que se ganan el cariño de las personas por lo que ofrecen y por cómo las hacen sentir. Frutirex es uno de ellos. ¡Muchos éxitos y que sigan creciendo! ❤️",
-        "fecha": "2026-11-09"
-      },
-      {
-        "autor": "Emy Nicolalde",
-        "nota": 5,
-        "texto": "Un exelente servicio 🥰 me gustó mucho el trato que tiene el tío Reex hacia sus guaguas ♥️",
-        "fecha": "2026-11-08"
-      },
-      {
-        "autor": "Juridia Espin M",
-        "nota": 5,
-        "texto": "Super buenos un sabor nada empalagoso y los envíos súper bien empacados",
-        "fecha": "2026-11-08"
+        "texto": "Exelente,me encanta demasiado las fresas y es mi lugar favorito!🥳",
+        "fecha": "2026-11-12"
       },
       {
         "autor": "Ana Chango",
@@ -80,8 +80,8 @@
         "fecha": "2026-11-07"
       }
     ],
-    "fuente": "Google Maps, más recientes (revisado el 17 de diciembre de 2026)",
-    "fecha": "2026-12-17"
+    "fuente": "Google Maps, más recientes (revisado el 19 de diciembre de 2026)",
+    "fecha": "2026-12-19"
   },
   "contador": {
     "servicio": "abacus.jasoncameron.dev/frutireex-com/visitas",
