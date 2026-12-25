@@ -1,12 +1,18 @@
 {
   "google": {
     "nota": 4.9,
-    "opiniones": 371,
+    "opiniones": 372,
     "data_id": "0x91d58b7485fdcf89:0x2e2cef1353b72836",
     "excluir": [
       "Freddy Navarrete"
     ],
     "resenas": [
+      {
+        "autor": "Javier Castro",
+        "nota": 5,
+        "texto": "Son las mejores Fresas, muy feliz de ser ecuatoriano y tener estás maravillas, Mica y Stalin son unas personas que transmiten una energía 10/10, el Pucho es muy lindo y el stiker navideño está chévere, con todo su equipo de trabajo son los mejores, les deseo lo mejor y sigan haciendo felices como lo uds lo hacen con nosotros ❤️‍🩹✨👌🏻",
+        "fecha": "2026-12-24"
+      },
       {
         "autor": "Katty Pozo",
         "nota": 5,
@@ -72,16 +78,10 @@
         "nota": 5,
         "texto": "Excelente servicio por parte del personal de Frutireex, y muy deliciosas 😋",
         "fecha": "2026-11-13"
-      },
-      {
-        "autor": "NAYELY GUACOLLANTE",
-        "nota": 5,
-        "texto": "Exelente,me encanta demasiado las fresas y es mi lugar favorito!🥳",
-        "fecha": "2026-11-12"
       }
     ],
-    "fuente": "Google Maps, más recientes (revisado el 22 de diciembre de 2026)",
-    "fecha": "2026-12-22"
+    "fuente": "Google Maps, más recientes (revisado el 25 de diciembre de 2026)",
+    "fecha": "2026-12-25"
   },
   "contador": {
     "servicio": "abacus.jasoncameron.dev/frutireex-com/visitas",
