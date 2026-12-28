@@ -1,7 +1,7 @@
 {
   "google": {
     "nota": 4.9,
-    "opiniones": 372,
+    "opiniones": 373,
     "data_id": "0x91d58b7485fdcf89:0x2e2cef1353b72836",
     "excluir": [
       "Freddy Navarrete"
@@ -80,8 +80,8 @@
         "fecha": "2026-11-13"
       }
     ],
-    "fuente": "Google Maps, más recientes (revisado el 25 de diciembre de 2026)",
-    "fecha": "2026-12-25"
+    "fuente": "Google Maps, más recientes (revisado el 28 de diciembre de 2026)",
+    "fecha": "2026-12-28"
   },
   "contador": {
     "servicio": "abacus.jasoncameron.dev/frutireex-com/visitas",
