@@ -38,5 +38,19 @@ Para no mostrar la reseña de alguien (por ejemplo, del equipo), agrega su nombr
 
 Para probar la tarea sin esperar a la madrugada: pestaña **Actions** → "Actualización diaria de la página" → **Run workflow**.
 
+## Modos de temporada
+La página se disfraza sola según la fecha (hora de Ecuador). Todo está en `index.html`: el encendido, al comienzo; los estilos, en `hw-css`, `nv-css` y `fa-css`.
+
+| Modo | Estado | Para verlo cuando quieras |
+|---|---|---|
+| Halloween | Apagado | `?halloween=1` |
+| Fiestas de Quito | Apagado | `?quito=1` |
+| Navidad 2026 | Apagado desde el 29-dic-2026 | `?navidad=1` |
+| Fin de Año 2026 | Encendido desde el 29-dic-2026. A la medianoche del 31 cambia solo a «¡Feliz 2027!» y se apaga solo al terminar el 3-ene-2027 | `?findeano=1` (y `?findeano=0` muestra la normal) |
+
+Para ver el cambio de las doce sin esperar: `?findeano=1&ahora=2026-12-31T23:59:40`.
+
+El horario de los días especiales (31-dic y 1-ene) está en `ESPECIAL`, dentro de `abierto()`.
+
 ## Contador de visitas
 El pie de página muestra cuántas veces se ha abierto la página (una por persona cada vez que entra; recargar no suma). Usa el contador público y gratuito https://abacus.jasoncameron.dev (clave `frutireex-com/visitas`). Para ver el número en cualquier momento: https://abacus.jasoncameron.dev/get/frutireex-com/visitas
