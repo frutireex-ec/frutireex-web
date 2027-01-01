@@ -1,12 +1,24 @@
 {
   "google": {
     "nota": 4.9,
-    "opiniones": 373,
+    "opiniones": 376,
     "data_id": "0x91d58b7485fdcf89:0x2e2cef1353b72836",
     "excluir": [
       "Freddy Navarrete"
     ],
     "resenas": [
+      {
+        "autor": "katherine Quishpe",
+        "nota": 5,
+        "texto": "Un lugar muy acogedor, y la atención 1000/10",
+        "fecha": "2026-12-31"
+      },
+      {
+        "autor": "Doménica Bosque",
+        "nota": 5,
+        "texto": "Son los mejoress, les deseo lo mejor que sigan cumpliendo sus sueños ❤️",
+        "fecha": "2026-12-31"
+      },
       {
         "autor": "Javier Castro",
         "nota": 5,
@@ -66,22 +78,10 @@
         "nota": 5,
         "texto": "Súper recomendado. El lugar muy bonito , la atención fue excelente , el sabor de las fresas, los toopings y el chocolate fue más que perfecto. Como sugerencia colocar un cambiador para bebés (puede ser plegable y empotrado a la pared ) para no quitar espacio en el sanitario. Muchos éxitos y sigan adelante. ✨🙏😋",
         "fecha": "2026-11-16"
-      },
-      {
-        "autor": "Victoria Carrasco",
-        "nota": 5,
-        "texto": "Un buen lugarr, muy recomendadoo la Gotzila estuvo buenasaaaaaaa 😉✨",
-        "fecha": "2026-11-14"
-      },
-      {
-        "autor": "Josue Solorzano",
-        "nota": 5,
-        "texto": "Excelente servicio por parte del personal de Frutireex, y muy deliciosas 😋",
-        "fecha": "2026-11-13"
       }
     ],
-    "fuente": "Google Maps, más recientes (revisado el 28 de diciembre de 2026)",
-    "fecha": "2026-12-28"
+    "fuente": "Google Maps, más recientes (revisado el 1 de enero de 2027)",
+    "fecha": "2027-01-01"
   },
   "contador": {
     "servicio": "abacus.jasoncameron.dev/frutireex-com/visitas",
